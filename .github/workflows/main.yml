@@ -1,4 +1,4 @@
-name: SecurityPipeline
+name: SecurityPipeline1
 
 on: [push]
 
